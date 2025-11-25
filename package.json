@@ -1,0 +1,19 @@
+{
+  "name": "figma-to-html-css",
+  "version": "1.0.0",
+  "description": "Convert Figma designs to HTML/CSS",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["figma", "html", "css", "converter"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "node-fetch": "^3.3.2"
+  }
+}
+
